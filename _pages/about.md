@@ -161,7 +161,7 @@ Yuhao Pan*,  <u>Haosong Peng*</u>, Zhengshen Zhang, Zhengyang Yan, Yalun Dai, Fu
 
 <nav class="paper-links" aria-label="World-to-Wrist resources">
   <a class="paper-link" href="https://yyyyu120.github.io/W2-VLA/" target="_blank" rel="noopener noreferrer"><i class="fas fa-globe" aria-hidden="true"></i><span>Homepage</span></a>
-  <a class="paper-link paper-link-github" href="https://github.com/yyyyu120/W2-VLA" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i><span>Code</span><span class="paper-link-stars" aria-label="GitHub stars"><i class="fas fa-star" aria-hidden="true"></i><span class="github-star-count" data-github-repo="yyyyu120/W2-VLA">—</span></span></a>
+  <a class="paper-link paper-link-github" href="https://github.com/yyyyu120/W2-VLA" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i><span>Code</span><span class="paper-link-stars" aria-label="32 GitHub stars"><i class="fas fa-star" aria-hidden="true"></i><span class="github-star-count" data-github-repo="yyyyu120/W2-VLA">32</span></span></a>
   <a class="paper-link paper-link-model" href="https://huggingface.co/yuuu94/W2-VLA" target="_blank" rel="noopener noreferrer" aria-label="World-to-Wrist model on Hugging Face"><i class="fas fa-cube" aria-hidden="true"></i><span>Model</span></a>
   <a class="paper-link paper-link-huggingface" href="https://huggingface.co/datasets/yuuu94/W2-VLA-Training-Data" target="_blank" rel="noopener noreferrer" aria-label="World-to-Wrist training dataset on Hugging Face"><i class="fas fa-database" aria-hidden="true"></i><span>Dataset</span></a>
 </nav>
@@ -186,7 +186,7 @@ Yuhao Pan*,  <u>Haosong Peng*</u>, Zhengshen Zhang, Zhengyang Yan, Yalun Dai, Fu
 
 <nav class="paper-links" aria-label="SpatialBench resources">
   <a class="paper-link" href="https://ropedia.github.io/SpatialBench/" target="_blank" rel="noopener noreferrer"><i class="fas fa-globe" aria-hidden="true"></i><span>Homepage</span></a>
-  <a class="paper-link paper-link-github" href="https://github.com/Ropedia/SpatialBench" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i><span>Code</span><span class="paper-link-stars" aria-label="117 GitHub stars"><i class="fas fa-star" aria-hidden="true"></i><span class="github-star-count" data-github-repo="Ropedia/SpatialBench">117</span></span></a>
+  <a class="paper-link paper-link-github" href="https://github.com/Ropedia/SpatialBench" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i><span>Code</span><span class="paper-link-stars" aria-label="146 GitHub stars"><i class="fas fa-star" aria-hidden="true"></i><span class="github-star-count" data-github-repo="Ropedia/SpatialBench">146</span></span></a>
   <a class="paper-link paper-link-huggingface" href="https://huggingface.co/datasets/ropedia-ai/SpatialBenchmark" target="_blank" rel="noopener noreferrer" aria-label="SpatialBench benchmark dataset on Hugging Face"><i class="fas fa-database" aria-hidden="true"></i><span>Benchmark</span></a>
 </nav>
 
@@ -210,7 +210,7 @@ Yuhao Pan*,  <u>Haosong Peng*</u>, Zhengshen Zhang, Zhengyang Yan, Yalun Dai, Fu
 
 <nav class="paper-links" aria-label="OmniVGGT resources">
   <a class="paper-link" href="https://livioni.github.io/OmniVGGT-official/" target="_blank" rel="noopener noreferrer"><i class="fas fa-globe" aria-hidden="true"></i><span>Homepage</span></a>
-  <a class="paper-link paper-link-github" href="https://github.com/Livioni/OmniVGGT-official" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i><span>Code</span><span class="paper-link-stars" aria-label="355 GitHub stars"><i class="fas fa-star" aria-hidden="true"></i><span class="github-star-count" data-github-repo="Livioni/OmniVGGT-official">355</span></span></a>
+  <a class="paper-link paper-link-github" href="https://github.com/Livioni/OmniVGGT-official" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i><span>Code</span><span class="paper-link-stars" aria-label="389 GitHub stars"><i class="fas fa-star" aria-hidden="true"></i><span class="github-star-count" data-github-repo="Livioni/OmniVGGT-official">389</span></span></a>
   <a class="paper-link paper-link-model" href="https://huggingface.co/Livioni/OmniVGGT" target="_blank" rel="noopener noreferrer" aria-label="OmniVGGT model on Hugging Face"><i class="fas fa-cube" aria-hidden="true"></i><span>Model</span></a>
 </nav>
 
@@ -387,6 +387,7 @@ IEEE Transactions on Services Computing (CCF-A)
       var repo = starCount.getAttribute('data-github-repo');
 
       fetch('https://api.github.com/repos/' + repo, {
+        cache: 'no-cache',
         headers: { Accept: 'application/vnd.github+json' }
       })
         .then(function (response) {
@@ -397,6 +398,8 @@ IEEE Transactions on Services Computing (CCF-A)
         })
         .then(function (repoData) {
           var count = repoData.stargazers_count;
+          if (!Number.isInteger(count) || count < 0) return;
+
           var formattedCount = count >= 1000
             ? new Intl.NumberFormat('en', { notation: 'compact', maximumFractionDigits: 1 }).format(count)
             : String(count);
@@ -408,7 +411,7 @@ IEEE Transactions on Services Computing (CCF-A)
           }
         })
         .catch(function () {
-          // Keep the server-fetched fallback count already rendered in the page.
+          // Keep the fallback count rendered in the page.
         });
     });
   })();

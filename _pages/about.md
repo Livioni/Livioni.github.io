@@ -20,9 +20,8 @@ redirect_from:
 
 <div class="about-summary" markdown="1">
 
-I am currently a PhD student at the [Division of Integrative Systems and Design](https://isd.hkust.edu.hk/), [HKUST](https://hkust.edu.hk/), supervised by [Prof. Wenchao Xu](https://huasion23.github.io/). Before that, I was a postgraduate student at X-NS Lab, [School of Automation](https://ac.bit.edu.cn/), [Beijing Institute of Technology](https://english.bit.edu.cn/), supervised by [A.P. Yufeng Zhan](https://ray-zhan.github.io/). I received my B.Eng. degree from the [College of Information Science and Technology](https://en-cist.buct.edu.cn/main.htm), [Beijing University of Chemical Technology](https://english.buct.edu.cn/main.htm). My research interests include 3D Vision, Embodied Intelligence, and Edge Intelligence.
+I am currently a first year Ph.D. student at the [Division of Integrative Systems and Design](https://isd.hkust.edu.hk/), [HKUST](https://hkust.edu.hk/), supervised by [Prof. Wenchao Xu](https://huasion23.github.io/). Before that, I was a postgraduate student at X-NS Lab, [School of Automation](https://ac.bit.edu.cn/), [Beijing Institute of Technology](https://english.bit.edu.cn/), supervised by [A.P. Yufeng Zhan](https://ray-zhan.github.io/). I received my B.Eng. degree from the [College of Information Science and Technology](https://en-cist.buct.edu.cn/main.htm), [Beijing University of Chemical Technology](https://english.buct.edu.cn/main.htm). My research interests include 3D Vision, Embodied Intelligence, and Edge Intelligence.
 
-Open for long-term internship opportunities in Embodied Intelligence.
 
 *The people who are crazy enough to think that they can change the world are the ones who do. ——Steve Jobs*
 
@@ -30,7 +29,7 @@ Open for long-term internship opportunities in Embodied Intelligence.
 
 # 🔥 News
 
-<div class="news-list" markdown="1">
+<div class="news-list" role="region" aria-labelledby="-news" tabindex="0" markdown="1">
 
 *2026.11.18 🎉🎉* We officially released "*[TCP4D: A Unified Tool-Center-Point Tracking and Generation Model for Robot Manipulation](https://arxiv.org/abs/2611.23143)*" for public preview. Explore the [project page](https://livioni.github.io/TCP4D/), [model weights](https://huggingface.co/collections/HarrisonPENG/tcp-4d-models), [datasets](https://huggingface.co/collections/HarrisonPENG/tcp4d-datasets-and-benchmark), and [benchmark](https://huggingface.co/datasets/HarrisonPENG/TCP4D-Benchmark).
 
@@ -50,13 +49,55 @@ Open for long-term internship opportunities in Embodied Intelligence.
 
 *2026.02.01 🎉🎉* Started my Ph.D. program at Division of Integrative Systems and Design, HKUST.
 
-<!-- *2025.11.03 🎉🎉* Joined the Division of Integrative Systems and Design, HKUST, as a research assistant. -->
+*2025.11.03 🎉🎉* Joined the Division of Integrative Systems and Design, HKUST, as a research assistant.
 
-<!-- *2025.01.28 🎉🎉* The paper “*DGTR: Distributed Gaussian Turbo-Reconstruction for Sparse-View Vast Scenes*” has been accepted in IEEE International Conference on Robotics and Automation (CCF-B). -->
+*2025.01.28 🎉🎉* The paper “*DGTR: Distributed Gaussian Turbo-Reconstruction for Sparse-View Vast Scenes*” has been accepted in IEEE International Conference on Robotics and Automation (CCF-B).
 
-<!-- *2024.10.01 🎉🎉* The paper “*Egret: Reinforcement Mechanism for Sequential Computation Offloading in Edge Computing*” has been accepted in IEEE Transactions on Services Computing (CCF-A). -->
+*2024.10.01 🎉🎉* The paper “*Egret: Reinforcement Mechanism for Sequential Computation Offloading in Edge Computing*” has been accepted in IEEE Transactions on Services Computing (CCF-A).
 
 </div>
+
+<script>
+  (function () {
+    const newsList = document.querySelector('.news-list');
+    const entries = newsList.querySelectorAll(':scope > p');
+    const visibleCount = 5;
+    if (entries.length <= visibleCount) return;
+
+    const visibleEntries = Array.from(entries).slice(0, visibleCount);
+    const firstEntry = visibleEntries[0];
+    const lastVisibleEntry = visibleEntries[visibleCount - 1];
+
+    function updateHeight() {
+      const height = lastVisibleEntry.getBoundingClientRect().bottom
+        - firstEntry.getBoundingClientRect().top + newsList.clientTop;
+      newsList.style.setProperty('--news-list-height', `${Math.ceil(height)}px`);
+    }
+
+    updateHeight();
+
+    if ('ResizeObserver' in window) {
+      const observer = new ResizeObserver(updateHeight);
+      visibleEntries.forEach((entry) => observer.observe(entry));
+    } else {
+      window.addEventListener('resize', updateHeight);
+    }
+  })();
+</script>
+
+# 📖 Education
+
+<div class="timeline-list" markdown="1">
+
+- *2026.02 - 2029.02 (expected)*, Ph.D. Student, Division of Integrative Systems and Design, HKUST, Hong Kong SAR
+- *2025.09 - 2026.01*, Research Assistant, Division of Integrative Systems and Design, HKUST, Hong Kong SAR
+- *2022.09 - 2025.06*, Postgraduate, Automation School, Beijing Institute of Technology, Beijing
+- *2018.09 - 2022.06*, Undergraduate, College of Information Science and Technology, Beijing University of Chemical Technology, Beijing
+
+  **Rank: 1/153** \| **GPA: 4.07/4.33**
+
+</div>
+<!-- - *2015.09-2018.06*, Chongqing Yucai High School, Chongqing -->
 
 # 📝 Publications 
 
@@ -77,7 +118,7 @@ Open for long-term internship opportunities in Embodied Intelligence.
 
 <nav class="paper-links" aria-label="TCP4D resources">
   <a class="paper-link" href="https://livioni.github.io/TCP4D/" target="_blank" rel="noopener noreferrer"><i class="fas fa-globe" aria-hidden="true"></i><span>Homepage</span></a>
-  <a class="paper-link" href="https://github.com/Livioni/TCP4D" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i><span>Code</span></a>
+  <a class="paper-link paper-link-github" href="https://github.com/Livioni/TCP4D" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i><span>Code</span><span class="paper-link-stars" aria-label="25 GitHub stars"><i class="fas fa-star" aria-hidden="true"></i><span class="github-star-count" data-github-repo="Livioni/TCP4D">25</span></span></a>
   <a class="paper-link paper-link-huggingface" href="https://huggingface.co/collections/HarrisonPENG/tcp4d-datasets-and-benchmark" target="_blank" rel="noopener noreferrer" aria-label="TCP4D datasets and benchmark on Hugging Face"><i class="fas fa-database" aria-hidden="true"></i><span>Dataset</span></a>
   <a class="paper-link paper-link-huggingface" href="https://huggingface.co/datasets/HarrisonPENG/TCP4D-Benchmark" target="_blank" rel="noopener noreferrer" aria-label="TCP4D benchmark on Hugging Face"><i class="fas fa-database" aria-hidden="true"></i><span>Benchmark</span></a>
   <a class="paper-link paper-link-model" href="https://huggingface.co/collections/HarrisonPENG/tcp-4d-models" target="_blank" rel="noopener noreferrer" aria-label="TCP4D models on Hugging Face"><i class="fas fa-cube" aria-hidden="true"></i><span>Model</span></a>
@@ -393,20 +434,6 @@ IEEE Transactions on Services Computing (CCF-A)
 - 一种视频分析边缘计算加速方法、装置、介质及产品,（已受理，除导师外第一发明人）
 - 一种基于图神经网络的 LRA 调度方法、设备及介质（已受理，除导师外第三发明人） -->
 
-# 📖 Education
-
-<div class="timeline-list" markdown="1">
-
-- *2026.02 - 2029.02 (expected)*, PhD Student, Division of Integrative Systems and Design, HKUST, Hong Kong SAR
-- *2025.09 - 2026.01*, Research Assistant, Division of Integrative Systems and Design, HKUST, Hong Kong SAR
-- *2022.09 - 2025.06*, Postgraduate, Automation School, Beijing Institute of Technology, Beijing
-- *2018.09 - 2022.06*, Undergraduate, College of Information Science and Technology, Beijing University of Chemical Technology, Beijing
-
-  **Rank: 1/153** \| **GPA: 4.07/4.33**
-
-</div>
-<!-- - *2015.09-2018.06*, Chongqing Yucai High School, Chongqing -->
-
 # 🎖 Honors and Awards
 
 <div class="timeline-list honor-list" markdown="1">
@@ -422,7 +449,14 @@ IEEE Transactions on Services Computing (CCF-A)
 
 </div>
 
-<!-- # 💻 Internships -->
+<!-- # 💻 Internships
+
+<p>
+  <a class="internship-link" href="https://agibot.com/research#research" target="_blank" rel="noopener noreferrer">
+    <img src="images/agibot-logo-color.png" alt="" width="486" height="116">
+    <span>AGIBOT</span>
+  </a>
+</p> -->
 
 <!-- - *2022.06 - 2022.07*, [China Academy of Information and Communications Technology (CAICT)](http://www.caict.ac.cn/), Chongqing. -->
 
@@ -430,11 +464,20 @@ IEEE Transactions on Services Computing (CCF-A)
 
 - **Software:** Python, Pytorch, Matlab & Simulink, R, C, Golang, Bash, Linux, Docker, Latex, MS Office -->
 
-# 📚 Skills
+<!-- # 📚 Skills
 
 <div class="skills-list" markdown="1">
 
 - **Language:** English (CET-6), IELTS 7.0, Mandarin (Native)
+
+</div> -->
+
+# 🤝 Academic Service
+
+<div class="timeline-list" markdown="1">
+
+- **Reviewer** — CVPR (2027), WWW (2027), ACM Multimedia (2024, 2026), Computer Networks
+- **Teaching Assistant (2026Fall)** — (ISDN2601) EXPLORING THE WORLD THROUGH SMART MECHATRONICS 
 
 </div>
 

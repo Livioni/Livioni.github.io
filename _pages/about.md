@@ -149,7 +149,7 @@ Shengyu Wang\*, Tengyue Nong\*, Junming Liu\*, <u>Haosong Peng*</u>, Siyu Li\*, 
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div class="paper-media-frame"><div class="badge">Preprint</div><video class="paper-media" autoplay muted loop playsinline preload="metadata" poster="images/geoalign-summary.svg" data-publication-autoplay aria-label="GeoAlign video preview"><source src="resources/videos/GeoAlign.mp4" type="video/mp4"><img src="images/geoalign-summary.svg" alt="GeoAlign geometry distillation and robot manipulation overview"></video></div></div>
+<div class='paper-box'><div class='paper-box-image'><div class="paper-media-frame"><div class="badge">Preprint</div><video class="paper-media" autoplay muted loop playsinline preload="metadata" poster="images/geoalign.png" data-publication-autoplay aria-label="GeoAlign video preview"><source src="resources/videos/GeoAlign.mp4" type="video/mp4"><img src="images/geoalign.png" alt="GeoAlign geometry distillation and robot manipulation overview"></video></div></div>
 <div class='paper-box-text' markdown="1">
 
 **[GeoAlign: Distilling Geometric Priors for Real-Time Robot Manipulation](https://arxiv.org/abs/2611.35867)**

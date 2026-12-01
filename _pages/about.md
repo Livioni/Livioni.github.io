@@ -31,6 +31,8 @@ I am currently a first year Ph.D. student at the [Division of Integrative System
 
 <div class="news-list" role="region" aria-labelledby="-news" tabindex="0" markdown="1">
 
+*2026.12.01 🎉🎉* Our paper "*[World-to-Wrist: Task-Conditioned Future Wrist Modeling for Fine-Grained Robot Manipulation](https://arxiv.org/abs/2608.05369)*" has been accepted to AAAI 2027.
+
 *2026.11.18 🎉🎉* We officially released "*[TCP4D: A Unified Tool-Center-Point Tracking and Generation Model for Robot Manipulation](https://arxiv.org/abs/2611.23143)*" for public preview. Explore the [project page](https://livioni.github.io/TCP4D/), [model weights](https://huggingface.co/collections/HarrisonPENG/tcp-4d-models), [datasets](https://huggingface.co/collections/HarrisonPENG/tcp4d-datasets-and-benchmark), and [benchmark](https://huggingface.co/datasets/HarrisonPENG/TCP4D-Benchmark).
 
 *2026.11.04 🎉🎉* We released "*[YANAMI: A Large-Scale Multimodal Dataset and Benchmark for Multiturn Stateful Interaction](https://arxiv.org/abs/2611.05280)*", together with the [dataset](https://huggingface.co/datasets/wsy-w1k/YANAMI_Dataset) and [benchmark](https://huggingface.co/datasets/wsy-w1k/YANAMI_Bench). Check out the [project page](https://rowletqwq.github.io/YANAMI/)!
@@ -105,7 +107,7 @@ I am currently a first year Ph.D. student at the [Division of Integrative System
 
 ### Selected Papers
 
-<div class='paper-box'><div class='paper-box-image'><div class="paper-media-frame"><div class="badge">Arxiv</div><video class="paper-media" autoplay muted loop playsinline preload="auto" poster="images/tcp4d.png" data-publication-autoplay aria-label="TCP4D video preview"><source src="resources/videos/TCP4D.mp4" type="video/mp4"><img src="images/tcp4d.png" alt="TCP4D tracking and generation preview"></video></div></div>
+<div class='paper-box'><div class='paper-box-image'><div class="paper-media-frame"><div class="badge">Preprint</div><video class="paper-media" autoplay muted loop playsinline preload="auto" poster="images/tcp4d.png" data-publication-autoplay aria-label="TCP4D video preview"><source src="resources/videos/TCP4D.mp4" type="video/mp4"><img src="images/tcp4d.png" alt="TCP4D tracking and generation preview"></video></div></div>
 <div class='paper-box-text' markdown="1">
 
 **[TCP4D: A Unified Tool-Center-Point Tracking and Generation Model for Robot Manipulation](https://arxiv.org/abs/2611.23143)**
@@ -147,13 +149,35 @@ Shengyu Wang\*, Tengyue Nong\*, Junming Liu\*, <u>Haosong Peng*</u>, Siyu Li\*, 
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div class="paper-media-frame"><div class="badge">Preprint</div><video class="paper-media" autoplay muted loop playsinline preload="auto" poster="images/world2wrist.png" data-publication-autoplay aria-label="World-to-Wrist video preview"><source src="resources/videos/world-to-wrist.mp4" type="video/mp4"><img src="images/world2wrist.png" alt="World-to-Wrist preview"></video></div></div>
+<div class='paper-box'><div class='paper-box-image'><div class="paper-media-frame"><div class="badge">Preprint</div><video class="paper-media" autoplay muted loop playsinline preload="metadata" poster="images/geoalign-summary.svg" data-publication-autoplay aria-label="GeoAlign video preview"><source src="resources/videos/GeoAlign.mp4" type="video/mp4"><img src="images/geoalign-summary.svg" alt="GeoAlign geometry distillation and robot manipulation overview"></video></div></div>
+<div class='paper-box-text' markdown="1">
+
+**[GeoAlign: Distilling Geometric Priors for Real-Time Robot Manipulation](https://arxiv.org/abs/2611.35867)**
+
+---
+
+Xiangyang Liu\*, <u>Haosong Peng*</u>, Sicheng Tian, Shuhan Zhao, Wenchao Xu, Yufeng Zhan, Yuanqing Xia
+
+---
+
+<nav class="paper-links" aria-label="GeoAlign resources">
+  <a class="paper-link" href="https://arxiv.org/pdf/2611.35867" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-pdf" aria-hidden="true"></i><span>PDF</span></a>
+  <a class="paper-link" href="resources/videos/GeoAlign.mp4" target="_blank" rel="noopener noreferrer"><i class="fas fa-play-circle" aria-hidden="true"></i><span>Video</span></a>
+</nav>
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div class="paper-media-frame"><div class="badge">AAAI 2027</div><video class="paper-media" autoplay muted loop playsinline preload="auto" poster="images/world2wrist.png" data-publication-autoplay aria-label="World-to-Wrist video preview"><source src="resources/videos/world-to-wrist.mp4" type="video/mp4"><img src="images/world2wrist.png" alt="World-to-Wrist preview"></video></div></div>
 <div class='paper-box-text' markdown="1">
 
 **[World-to-Wrist: Task-Conditioned Future Wrist Modeling for Fine-Grained Robot Manipulation](https://arxiv.org/abs/2608.05369)**
 
 ---
 
+2027 AAAI Conference on Artificial Intelligence (CCF-A)
+
+---
 
 Yuhao Pan*,  <u>Haosong Peng*</u>, Zhengshen Zhang, Zhengyang Yan, Yalun Dai, Fushuo Huo, Chujie Wang, Tianyu Qi, Xiucheng Wang, Nan Cheng, Wenchao Xu
 

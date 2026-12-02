@@ -269,18 +269,41 @@ body {
     background: #d99a16;
 }
 
-.internship-link {
+.internship-entry {
     align-items: center;
-    display: inline-flex;
-    font-weight: 650;
-    gap: .75rem;
+    border-bottom: 1px solid #e7edf4;
+    display: grid;
+    gap: clamp(1rem, 3vw, 1.75rem);
+    grid-template-columns: clamp(7rem, 22vw, 9.5rem) minmax(0, 1fr);
+    padding: .9rem 0;
+}
 
+.internship-link {
     img {
-        background: #fff;
         display: block;
         height: auto;
-        width: 9rem;
+        width: 100%;
     }
+}
+
+.internship-details {
+    line-height: 1.45;
+    text-align: right;
+}
+
+.internship-role {
+    color: #174f91;
+    font-size: 1.15em;
+    font-weight: 700;
+}
+
+.internship-period,
+.internship-location {
+    color: #66798f;
+}
+
+.internship-period {
+    margin-top: .2rem;
 }
 
 .skills-list {
@@ -328,7 +351,8 @@ body {
 
     i,
     .ai,
-    .author__x-icon {
+    .author__x-icon,
+    .author__brand-icon {
         color: #245b9e;
     }
 }

@@ -105,8 +105,6 @@ I am currently a first year Ph.D. student at the [Division of Integrative System
 
 ## 📜 Articles & Manuscripts (* denotes equal contribution)
 
-### Selected Papers
-
 <div class='paper-box'><div class='paper-box-image'><div class="paper-media-frame"><div class="badge">Preprint</div><video class="paper-media" autoplay muted loop playsinline preload="auto" poster="images/tcp4d.png" data-publication-autoplay aria-label="TCP4D video preview"><source src="resources/videos/TCP4D.mp4" type="video/mp4"><img src="images/tcp4d.png" alt="TCP4D tracking and generation preview"></video></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -476,14 +474,18 @@ IEEE Transactions on Services Computing (CCF-A)
 
 </div>
 
-<!-- # 💻 Internships
+# 💻 Internships
 
-<p>
+<div class="internship-entry">
   <a class="internship-link" href="https://agibot.com/research#research" target="_blank" rel="noopener noreferrer">
-    <img src="images/agibot-logo-color.png" alt="" width="486" height="116">
-    <span>AGIBOT</span>
+    <img src="{{ '/images/agibot.png' | relative_url }}" alt="AGIBOT Research" width="700" height="372" loading="lazy">
   </a>
-</p> -->
+  <div class="internship-details">
+    <div class="internship-role">Research Intern</div>
+    <div class="internship-period"><time datetime="2026-12">Dec. 2026</time> - Now</div>
+    <div class="internship-location">Beijing</div>
+  </div>
+</div>
 
 <!-- - *2022.06 - 2022.07*, [China Academy of Information and Communications Technology (CAICT)](http://www.caict.ac.cn/), Chongqing. -->
 
@@ -499,7 +501,7 @@ IEEE Transactions on Services Computing (CCF-A)
 
 </div> -->
 
-# 🤝 Academic Service
+# 🤝 Academic Services
 
 <div class="timeline-list" markdown="1">
 

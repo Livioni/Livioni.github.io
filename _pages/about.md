@@ -159,6 +159,7 @@ Xiangyang Liu\*, <u>Haosong Peng*</u>, Sicheng Tian, Shuhan Zhao, Wenchao Xu, Yu
 ---
 
 <nav class="paper-links" aria-label="GeoAlign resources">
+  <a class="paper-link" href="https://ttoeeeerdr.github.io/GeoAlign/" target="_blank" rel="noopener noreferrer"><i class="fas fa-globe" aria-hidden="true"></i><span>Homepage</span></a>
   <a class="paper-link" href="https://arxiv.org/pdf/2611.35867" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-pdf" aria-hidden="true"></i><span>PDF</span></a>
   <a class="paper-link" href="resources/videos/GeoAlign.mp4" target="_blank" rel="noopener noreferrer"><i class="fas fa-play-circle" aria-hidden="true"></i><span>Video</span></a>
 </nav>
@@ -177,7 +178,7 @@ Xiangyang Liu\*, <u>Haosong Peng*</u>, Sicheng Tian, Shuhan Zhao, Wenchao Xu, Yu
 
 ---
 
-Yuhao Pan*,  <u>Haosong Peng*</u>, Zhengshen Zhang, Zhengyang Yan, Yalun Dai, Fushuo Huo, Chujie Wang, Tianyu Qi, Xiucheng Wang, Nan Cheng, Wenchao Xu
+Yuhao Pan*,  <u>Haosong Peng*</u>, Zhengyang Yan, Yalun Dai, Fushuo Huo, Chujie Wang, Tianyu Qi, Xiucheng Wang, Nan Cheng, Zhengshen Zhang, Wenchao Xu
 
 ---
 

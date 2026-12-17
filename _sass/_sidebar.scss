@@ -80,6 +80,7 @@
 
 .author__avatar {
   display: table-cell;
+  margin: 0;
   vertical-align: top;
   width: 75px;
   // set width only, for non-square avatars
@@ -92,13 +93,39 @@
   }
 
   img {
+    margin: 0;
     max-width: 175px;
     min-width: 75px;
     border-radius: 50%;
 
     @include breakpoint($large) {
-      padding: 5px;
+      padding: 2px;
       border: 1px solid $border-color;
+    }
+  }
+}
+
+.author__avatar--captioned {
+  flex-shrink: 0;
+  max-width: 175px;
+  width: 8rem;
+
+  @include breakpoint($large) {
+    width: 100%;
+  }
+
+  img {
+    display: block;
+    border-radius: $border-radius;
+  }
+
+  figcaption {
+    margin: .4rem 0 0;
+    font-size: .68rem;
+    text-align: center;
+
+    @include breakpoint($large) {
+      font-size: .78rem;
     }
   }
 }

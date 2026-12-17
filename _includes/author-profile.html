@@ -4,9 +4,10 @@
 
 <div itemscope itemtype="http://schema.org/Person" class="profile_box">
 
-  <div class="author__avatar">
-    <img src="{{ author.avatar }}" class="author__avatar" alt="{{ author.name }}">
-  </div>
+  <figure class="author__avatar{% if author.avatar_caption %} author__avatar--captioned{% endif %}">
+    <img src="{{ author.avatar | relative_url }}" alt="{{ author.name | escape }}">
+    {% if author.avatar_caption %}<figcaption>{{ author.avatar_caption | escape }}</figcaption>{% endif %}
+  </figure>
 
   <div class="author__content">
     <h3 class="author__name">{{ author.name }}</h3>

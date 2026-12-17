@@ -31,7 +31,9 @@ I am currently a first year Ph.D. student at the [Division of Integrative System
 
 <div class="news-list" role="region" aria-labelledby="-news" tabindex="0" markdown="1">
 
-*2026.12.01 🎉🎉* Our paper "*[World-to-Wrist: Task-Conditioned Future Wrist Modeling for Fine-Grained Robot Manipulation](https://arxiv.org/abs/2608.05369)*" has been accepted to AAAI 2027.
+*2026.12.17 🎉🎉* Our paper "*[YANAMI: A Large-Scale Multimodal Dataset and Benchmark for Multiturn Stateful Interaction](https://arxiv.org/abs/2611.05280)*" has been accepted to ICLR 2027, thank all the authors!
+
+*2026.12.01 🎉🎉* Our paper "*[World-to-Wrist: Task-Conditioned Future Wrist Modeling for Fine-Grained Robot Manipulation](https://arxiv.org/abs/2608.05369)*" has been accepted to AAAI 2027, thank all the authors!
 
 *2026.11.18 🎉🎉* We officially released "*[TCP4D: A Unified Tool-Center-Point Tracking and Generation Model for Robot Manipulation](https://arxiv.org/abs/2611.23143)*" for public preview. Explore the [project page](https://livioni.github.io/TCP4D/), [model weights](https://huggingface.co/collections/HarrisonPENG/tcp-4d-models), [datasets](https://huggingface.co/collections/HarrisonPENG/tcp4d-datasets-and-benchmark), and [benchmark](https://huggingface.co/datasets/HarrisonPENG/TCP4D-Benchmark).
 
@@ -127,10 +129,14 @@ I am currently a first year Ph.D. student at the [Division of Integrative System
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div class="paper-media-frame"><div class="badge">Preprint</div><img class="paper-media" src="images/yanami_teaser.png" alt="YANAMI dataset and benchmark teaser" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div class="paper-media-frame"><div class="badge">ICLR 2027</div><img class="paper-media" src="images/yanami_teaser.png" alt="YANAMI dataset and benchmark teaser" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **[YANAMI: A Large-Scale Multimodal Dataset and Benchmark for Multiturn Stateful Interaction](https://arxiv.org/abs/2611.05280)**
+
+---
+
+2027 International Conference on Learning Representations (CCF-A)
 
 ---
 
@@ -506,7 +512,7 @@ IEEE Transactions on Services Computing (CCF-A)
 
 <div class="timeline-list" markdown="1">
 
-- **Reviewer** — CVPR (2027), WWW (2027), ACM Multimedia (2024, 2026), Computer Networks
+- **Reviewer** — CVPR (2027), WWW (2027), ACM Multimedia (2024, 2026), IEEE Transactions on Multimedia, Computer Networks
 - **Teaching Assistant (2026Fall)** — (ISDN2601) EXPLORING THE WORLD THROUGH SMART MECHATRONICS 
 
 </div>

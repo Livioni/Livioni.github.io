@@ -25,7 +25,8 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 # Site Author
 author:
   name             : "Peng Haosong"
-  avatar           : "images/livion.png"
+  avatar           : "images/livion.jpeg"
+  avatar_caption   : "NeurIPS 2026 @ Sydney, Australia"
   bio              : "Hong Kong University of Science and Technology"
   location         : "Hong Kong SAR, China"
   employer         :

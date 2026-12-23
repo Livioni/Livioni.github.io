@@ -180,7 +180,7 @@ Xiangyang Liu\*, <u>Haosong Peng*</u>, Sicheng Tian, Shuhan Zhao, Wenchao Xu, Yu
 
 ---
 
-2027 AAAI Conference on Artificial Intelligence (CCF-A)
+2027 AAAI Conference on Artificial Intelligence (CCF-A)   <span style="color:red">Oral</span>
 
 ---
 
@@ -229,7 +229,7 @@ Yuhao Pan*,  <u>Haosong Peng*</u>, Zhengyang Yan, Yalun Dai, Fushuo Huo, Chujie 
 
 ---
 
-2026 Computer Vision and Pattern Recognition (CCF-A) <span style="color:red">Highlight</span>
+2026 Computer Vision and Pattern Recognition (CCF-A)   <span style="color:red">Highlight</span>
 
 ---
 
